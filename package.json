@@ -4,6 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "dev": "node --env-file=.env.local index.js",
+    "deploy:preview": "vercel",
+    "deploy:prod": "vercel --prod",
+    "logs": "vercel logs",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],

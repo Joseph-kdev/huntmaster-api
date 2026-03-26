@@ -57,6 +57,10 @@ const model = new ChatGoogleGenerativeAI({
 
 const chain = prompt.pipe(model)
 
+app.get('/', async (req, res) => {
+    res.send("Welcome, You seem lost.")
+})
+
 app.post('/api/extract-skills', rateLimit, async(req, res) => {
     const { description } = req.body
 
